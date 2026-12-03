@@ -7,9 +7,9 @@ on:
 jobs:
   test_demo:
    runs-on: ubuntu-latest
-  steps:
+   steps:
    - name: code checkout
-    run: echo"full execuated"
+    run: echo "full execuated"
   
  
  
