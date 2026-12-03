@@ -1,0 +1,15 @@
+name: Debesh Mandal
+
+on:
+ push:
+  branches: [ main ]
+
+jobs:
+  test_demo:
+   runs-on: ubuntu-latest
+  steps:
+   - name: code checkout
+    run: echo"full execuated"
+  
+ 
+ 
