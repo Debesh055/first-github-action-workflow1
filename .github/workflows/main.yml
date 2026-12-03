@@ -9,7 +9,7 @@ jobs:
    runs-on: ubuntu-latest
    steps:
    - name: code checkout
-    run: echo "full execuated"
+     run: echo "full execuated"
   
  
  
